@@ -1,0 +1,41 @@
+{
+    "ga_seed": 42,
+    "population_size": 16,
+    "generations": 15,
+    "mutation_probability": 0.2,
+    "tuning_seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "test_seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+    ],
+    "best_tuning_mean_score": 3228.0,
+    "best_params": {
+        "danger_distance": 2.0344,
+        "danger_height": 1.3185,
+        "shoot_distance": 1.0744
+    }
+}
